@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="js/weather.js"></script>
+    <title>Weather Forecast</title>
+</head>
+<body id="ng">
+    <script src="weather.js"></script>
+
+    <!-- Header -->
+    <h1>Welcome to Your Weather Forecast</h1>
+    <p>Enter a location below to get the latest weather updates.</p>
+
+    <!-- Search Bar -->
+    <div>
+        <input type="text" id="location" placeholder="Enter location...">
+        <button onclick="getWeather()">🔍 Search</button>
+    </div>
+
+    <!-- Weather Information Display -->
+    <div id="weather-info"></div>
+
+    <script>
+        function getWeather() {
+            const location = document.getElementById('location').value;
+            document.getElementById('weather-info').innerHTML = 
+                `<p>Fetching weather for <strong>${location}</strong>... Please wait.</p>`;
+        }
+    </script>
+
+</body>
+</html>
